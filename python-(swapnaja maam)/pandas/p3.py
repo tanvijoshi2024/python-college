@@ -35,7 +35,9 @@ print(df)
 #renaming a column
 df.rename(columns={"NT":"NET Tech"},inplace=True)
 print(df)
-
+#calculate average
+df["Average"]=df[["Python","DSA","ADBMS","Net Tech"]].mean(axis=1)
+print(df)
 #drop a column
-df.drop(columns=["total"], inplace=True)
+df.drop(columns=["Average"], inplace=True)
 print(df)
