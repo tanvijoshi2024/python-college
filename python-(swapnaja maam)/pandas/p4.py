@@ -19,7 +19,7 @@ ex_prod=df[df["Price"]>10000]
 print(ex_prod)
 
 #filter based on multiple conditions
-result-df[(df["Category"]=="Electronics")(df["Price"]>100)]
+result=df[(df["Category"]=="Electronics")(df["Price"]>100)]
 print(result)
 
 #sorted by product price
@@ -38,8 +38,8 @@ print(sor_df)
 
 #handling missing values and duplicate data
 data={
-    "Name":["Rohan","Harshita","Tanay","Chitra","Chitra"]
-    "Marks":[78,65,None,85,85]
+    "Name":["Rohan","Harshita","Tanay","Chitra","Chitra"],
+    "Marks":[78,65,None,85,85],
     "Attendance":[72,56,42,None,None]
 }
 df=pd.DataFrame(data)
