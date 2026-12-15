@@ -1,5 +1,5 @@
 import pandas as pd
-df = pd.read_csv("python-(swapnaja maam)/pandas/sales.csv")
+df = pd.read_csv("sales.csv")
 
 print(df)
 #display last five records
@@ -61,3 +61,8 @@ print(df)
 
 #identify duplicate
 print(df.duplicated())
+
+#remove duplicates
+df=df.drop_duplicates()
+print(df)
+
