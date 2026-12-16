@@ -159,3 +159,43 @@ sensor_data["Temperature"].plot(
     bins=5
 )
 plt.show()
+
+cat_summery=df.groupby("Category").agg(
+    Total_order=("OrderID","count"),
+    Total_Quantity=("Quantity","sum"),
+    Total_revenue=("Revenue","sum"),
+    Average_revenue=("Revenue","mean"),
+    Average_price=("Price","mean")
+)
+print(cat_summery)
+
+#compare catrgory wise quantity and reven us
+cat_summery[["Total_Quantity","Total_revenue"]].plot(
+    kind="bar",
+    subplots=True,
+    layout=(1,2),
+    figsize=(12,5),
+    legend=False
+)
+plt.tight_layout()
+plt.show()
+
+# top 5 product by revenue
+product_revenue = (
+    df.groupby("Product")["Revenue"]
+    .sum()
+    .sort_values(ascending=False)
+    .head(5)
+)
+print(product_revenue)
+
+product_revenue.plot(
+    kind="barh",
+    color="teal",
+    edgecolor="black"
+)
+plt.title("top 5 products by Revenue")
+plt.xlabel("Revenue")
+plt.ylabel("Product")
+plt.tight_layout()
+plt.show
