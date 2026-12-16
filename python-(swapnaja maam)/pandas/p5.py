@@ -198,4 +198,4 @@ plt.title("top 5 products by Revenue")
 plt.xlabel("Revenue")
 plt.ylabel("Product")
 plt.tight_layout()
-plt.show
+plt.show()
