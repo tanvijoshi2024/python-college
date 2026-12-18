@@ -75,5 +75,3 @@ print(re.sub(r'Python','Java',text))
 #split
 print(re.split(r'\s+',text))
 
-
-
